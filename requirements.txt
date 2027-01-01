@@ -1,0 +1,16 @@
+# Clean Linux x86_64 virtual environment, Python 3.12.
+# Install PyTorch cu130 via scripts/install.sh first.
+torch==2.9.1
+triton==3.5.1
+megatron-core==0.21.0
+flash-linear-attention==0.5.1
+fla-core==0.5.1
+transformers==4.57.3
+einops==0.8.1
+numpy==1.26.4
+packaging>=24.2
+psutil>=6.0
+pyyaml>=6
+tqdm>=4.67
+typing-extensions>=4.12
+nvidia-ml-py>=12.570.86
